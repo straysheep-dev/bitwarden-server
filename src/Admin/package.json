@@ -9,9 +9,9 @@
   },
   "devDependencies": {
     "bootstrap": "4.5.0",
-    "del": "6.0.0",
+    "del": "9.0.1",
     "font-awesome": "4.7.0",
-    "gulp": "4.0.2",
+    "gulp": "5.0.1",
     "gulp-sass": "5.1.0",
     "jquery": "3.5.1",
     "merge-stream": "2.0.0",
